@@ -7,7 +7,7 @@ public:
         while(lp < rp) {
             int w = rp -lp;
             int h = min(height[lp] , height[rp]);
-            int currWater = (w * h) ;
+            int currWater = w * h;
             maxWater = max(maxWater , currWater);
 
             height[lp] < height[rp] ? lp++ : rp--;
