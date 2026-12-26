@@ -11,7 +11,8 @@ public:
             }
         } 
 
-        return vector<int>(on.begin(), on.end());
+        vector <int> ans(on.begin(), on.end());
+        return ans;
         
     }
 };
